@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables (contains API keys!)
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Proprietary documents / sensitive PDFs
+documentos/
+
+# HuggingFace model cache (optional - large files)
+# ~/.cache/huggingface/
+
+# FAISS index files (if you save them locally)
+*.faiss
+*.index
+
+# OS files
+.DS_Store
+Thumbs.db
